@@ -15,7 +15,7 @@ st.set_page_config(page_title="COVID Dashboard", layout="wide")
 # -----------------------------
 @st.cache_data
 def load_data():
-    df = pd.read_csv(".\src\data.csv")
+    df = pd.read_csv("src/data.csv")
     df = df.dropna(subset=["dateRep", "cases", "deaths", "countriesAndTerritories"])
     df["dateRep"] = pd.to_datetime(df["dateRep"], dayfirst=True, errors="coerce")
     df = df.dropna(subset=["dateRep"])
