@@ -5,5 +5,4 @@ toml
 plotly
 statsmodels
 prophet
-shutil
 folium
