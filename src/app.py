@@ -9,26 +9,6 @@ import shutil
 
 st.set_page_config(page_title="COVID Dashboard", layout="wide")
 
-# Sélecteur de thème
-theme_choice = st.sidebar.selectbox(
-    "Choisissez un thème :",
-    ["Sombre", "Clair", "Contraste"]
-)
-
-# Mapping fichier → choix
-theme_files = {
-    "Sombre": ".streamlit/dark.toml",
-    "Clair": ".streamlit/light.toml",
-    "Contraste": ".streamlit/contrast.toml"
-}
-
-# Copier le thème choisi dans config.toml
-shutil.copy(theme_files[theme_choice], ".streamlit/config.toml")
-
-st.success(f"Thème appliqué : {theme_choice}. Rechargez la page pour voir le changement.")
-
-
-
 
 # -----------------------------
 # Chargement + nettoyage
